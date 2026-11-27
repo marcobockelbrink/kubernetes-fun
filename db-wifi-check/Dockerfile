@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim@sha256:63bb298d2b7b88f176f51b5189f54ce6535c997682ea70885d2132f5d473a8a5
 
 # Reine Standardbibliothek, keine System-Pakete noetig
 # (die App misst per TCP-Connect zum DNS-Port, nicht per ICMP-Ping).
